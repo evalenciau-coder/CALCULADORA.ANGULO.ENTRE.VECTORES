@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Calculadora de Ángulos | Ángulo entre Vectores</title>
+
+    <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <h1> Calculadorora de Ángulos entre Vectores </h1>
+        <p>Descubre el ángulo \(\theta\) entre dos vectores \(\mathbf{u}\) y \(\mathbf{v}\) en \(\mathbb{R}^3\).</p>
+
+        <h2>Entrada de Vectores</h2>
+        <div class="vector-input">
+            <strong>Vector \(\mathbf{u}\):</strong> : <input type="number" id="ux" value="1"> : <input type="number" id="uy" value="0"> : <input type="number" id="uz" value="0">
+        </div>
+        <div class="vector-input">
+            <strong>Vector \(\mathbf{v}\):</strong> : <input type="number" id="vx" value="1"> : <input type="number" id="vy" value="1"> : <input type="number" id="vz" value="0">
+        </div>
+
+        <button onclick="calcularAngulo()">Calcular Ángulo</button>
+
+        <div class="output-box">
+            <h2>Paso a Paso</h2>
+
+            <p><strong>1. Producto Escalar (\(\mathbf{u} \cdot \mathbf{v}\)):</strong></p>
+            <div id="resultado_dot" class="formula"></div>
+
+            <p><strong>2. Magnitudes (\(|\mathbf{u}|, |\mathbf{v}|\)):</strong></p>
+            <div id="resultado_magnitudes" class="formula"></div>
+
+            <p><strong>3. Cociente (\(\cos(\theta)\)):</strong></p>
+            <div id="resultado_cociente" class="formula"></div>
+
+            <h2>Ángulo Final Revelado (\(\theta\)):</h2>
+            <div id="resultado_final"></div>
+
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,110 @@
+/* Cópialo y pégalo en un archivo llamado: style.css */
+/* Estilos inspirados en un diseño místico/futurista */
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 40px 20px;
+    background: linear-gradient(135deg, #1f1c2c 0%, #928dab 100%);
+    /* Degradado oscuro y elegante */
+    color: #f0f0f0;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    background-color: #36324d;
+    /* Púrpura oscuro */
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.7);
+    border: 2px solid #ffcc00;
+    /* Borde dorado/celestial */
+}
+
+h1 {
+    color: #ffcc00;
+    /* Dorado */
+    text-align: center;
+    border-bottom: 2px solid #ffcc00;
+    padding-bottom: 10px;
+}
+
+h2 {
+    color: #87ceeb;
+    /* Azul cielo */
+    margin-top: 25px;
+}
+
+.vector-input {
+    background-color: #4b4764;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+input[type="number"] {
+    width: 70px;
+    padding: 8px;
+    border: none;
+    border-radius: 4px;
+    background-color: #f0f0f0;
+    color: #333;
+}
+
+button {
+    background-color: #ffcc00;
+    color: #36324d;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.1s;
+}
+
+button:hover {
+    background-color: #e0b400;
+    transform: translateY(-2px);
+}
+
+.output-box {
+    margin-top: 30px;
+    padding: 20px;
+    background-color: #2b283d;
+    /* Fondo de resultado más oscuro */
+    border-radius: 8px;
+    border-left: 5px solid #87ceeb;
+}
+
+.output-box strong {
+    font-size: 1.1em;
+    color: #ffcc00;
+}
+
+.formula {
+    font-family: 'Consolas', monospace;
+    white-space: pre-wrap;
+    /* Mantiene los saltos de línea */
+    background-color: #000000;
+    color: #c0c0c0;
+    padding: 15px;
+    border-radius: 6px;
+    margin-top: 15px;
+    border: 1px dashed #555;
+}
+
+#resultado_final {
+    font-size: 1.8em;
+    color: #ff6347;
+    /* Rojo intenso para el resultado */
+    font-weight: bold;
+    text-align: center;
+    margin: 20px 0;
+    background-color: #2b283d;
+    padding: 10px;
+    border-radius: 5px;
+    line-height: 1.4;
+    /* Espaciado para las nuevas líneas */
+}
